@@ -14,6 +14,7 @@ Comments:		Projects III - Coded Messaging System
 
 				- reworked newText() and playText() to run continuously
 				- implemented audio messaging system
+				- Skibidi
 
 ==========================================================================================================================
 */
